@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experience — Md. Mosfikur Rahman</title>
+<meta name="description" content="Engineering Team Lead at Akij iBOS Ltd. Backend roles across Travilo, REVE Systems' Customs Bond Management System, and BJIT's work for Rakuten and Denka.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://mdmosfikurrahman.github.io/experience/">
+<link rel="stylesheet" href="/style.css">
+<script>(function(){try{var s=localStorage.getItem("theme");var d=s?s==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;if(d)document.documentElement.classList.add("dark");}catch(e){}})();</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="row">
+    <a class="brand" href="/">Md. Mosfikur Rahman</a>
+    <nav class="main">
+      <a data-path="/" href="/">Home</a>
+      <a data-path="/work/" href="/work/">Work</a>
+      <a data-path="/experience/" href="/experience/" aria-current="page">Experience</a>
+      <a data-path="/publications/" href="/publications/">Publications</a>
+      <a data-path="/about/" href="/about/">About</a>
+      <button id="theme-toggle" type="button">Dark</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="eyebrow">Experience</p>
+  <h1>Four years, three companies</h1>
+  <p class="lede">Backend roles in Java and .NET, moving from GraphQL BFF work for Japanese e-commerce, through national compliance software, to leading a platform team today.</p>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3 class="entry-title">Engineering Team Lead · Software Engineer L-II</h3>
+      <span class="entry-sub">Nov 2024 – present</span>
+    </div>
+    <p class="entry-org">Akij iBOS Ltd. · Dhaka, BD</p>
+    <p>Backend architect for Travilo, a multi-client OTA SaaS platform spanning B2B, B2C, and API/consortium clients across live white-label deployments. Scalable, configurable, rule-driven systems on .NET 9, with hands-on Docker and Kubernetes deployment.</p>
+    <ul class="bullets">
+      <li>Designed and built the backend architecture for Travilo from an empty repository to live white-label deployments for B2B, B2C and API clients.</li>
+      <li>Built the flight-search aggregation layer: a gRPC fan-out to supplier and GDS connectors, streamed over Server-Sent Events so the first fares reach the screen while slower suppliers are still answering.</li>
+      <li>Modelled pricing, markup, discount, and ancillary logic as tenant configuration rather than code, putting the live rules in operations' hands.</li>
+      <li>Built the platform observability layer, now the primary tool for production diagnosis and on-call triage.</li>
+      <li>Lead the engineering team across backend, frontend, and supplier integration — mentoring, daily scrum, code review, and pair programming, alongside on-call production support.</li>
+    </ul>
+    <p class="stack-line"><em>Stack</em> — .NET 9, SQL Server, MongoDB, DynamoDB, Drools, gRPC, GraphQL, Docker, Kubernetes</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3 class="entry-title">Software Engineer</h3>
+      <span class="entry-sub">Jul 2023 – Oct 2024</span>
+    </div>
+    <p class="entry-org">REVE Systems Ltd. · Dhaka, BD</p>
+    <p>Java and Spring Boot backend for the national Customs Bond Management System, which took garment exporters' customs compliance off paper. Full-stack modules in Thymeleaf and Oracle, designed with senior engineers.</p>
+    <ul class="bullets">
+      <li>Shipped production modules for NBR's Customs Bond system, working through overall design with senior engineers and architects.</li>
+      <li>Built features across the stack, from Thymeleaf pages down to the Spring Boot services and the Oracle schema.</li>
+      <li>Improved system throughput ~25% through query tuning and access-path refactoring.</li>
+      <li>Hardened authentication and authorisation via OAuth2 and Spring Security.</li>
+      <li>Automated BGMEA / BKMEA sync for garment-export declaration processing.</li>
+    </ul>
+    <p class="stack-line"><em>Stack</em> — Java, Spring Boot, Thymeleaf, Oracle, OAuth2</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <h3 class="entry-title">Software Engineer · Backend (GraphQL BFF)</h3>
+      <span class="entry-sub">Apr 2022 – Jun 2023</span>
+    </div>
+    <p class="entry-org">BJIT Group · Dhaka, BD</p>
+    <p>Backend for Rakuten Echiba e-commerce and the Denka corporate CMS. GraphQL-based BFF, schema-stitched resolvers, and database optimisation, with delivery to Japanese stakeholders.</p>
+    <ul class="bullets">
+      <li>Built GraphQL BFF services for deeply nested e-commerce data, using resolver batching to keep the calls down.</li>
+      <li>Worked out schema design and backend approach together with Rakuten's engineers and the BJIT team.</li>
+      <li>Reduced query latency via schema stitching and join-path optimisation.</li>
+      <li>Delivered CMS and multilingual content logic for the Denka corporate site.</li>
+    </ul>
+    <p class="stack-line"><em>Stack</em> — Java, Spring Boot, GraphQL, Thymeleaf, Oracle</p>
+  </div>
+
+  <h2>Education</h2>
+  <ul class="meta-list">
+    <li><span class="k">2018 – 2021</span><span>B.Sc. in Computer Science &amp; Engineering, Daffodil International University, Dhaka — CGPA 3.83/4.00</span></li>
+    <li><span class="k">2021</span><span>Exchange semester in Computer Science, Adam Mickiewicz University, Poznań — passed with 80%, 6 ECTS</span></li>
+    <li><span class="k">2014 – 2016</span><span>HSC, Major General Mahmudul Hasan Adarsha College, Tangail — GPA 4.67/5.00</span></li>
+    <li><span class="k">2009 – 2014</span><span>SSC, Police Lines Adarsha High School, Tangail — GPA 5.00/5.00</span></li>
+  </ul>
+
+  <h2>Technical skills</h2>
+  <p><strong>Languages</strong> — Java (8–21), C#, TypeScript/JavaScript, Python, SQL.<br>
+  <strong>Backend</strong> — Spring Boot, Spring Security, ASP.NET Core, JPA/JDBC, GraphQL.<br>
+  <strong>Data</strong> — Oracle, PostgreSQL, SQL Server, MySQL, MongoDB, DynamoDB.<br>
+  <strong>Platform</strong> — Docker, Kubernetes, gRPC, OAuth2, JWT, CI/CD.<br>
+  <strong>Architecture</strong> — Microservices, modular monolith, clean architecture, Drools · Camunda.</p>
+</main>
+
+<footer class="site">
+  <div class="row">
+    <span>© 2026 Md. Mosfikur Rahman · Dhaka, Bangladesh</span>
+    <span><a href="mailto:mdmosfikurrahman.cse@gmail.com">mdmosfikurrahman.cse@gmail.com</a></span>
+  </div>
+</footer>
+
+<script src="/main.js"></script>
+</body>
+</html>
