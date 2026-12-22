@@ -1,14 +1,14 @@
-@import url("https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@600;700;800&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,400;0,500;0,700;1,400&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap");
 
 :root {
-  --navy: #0b3d91;
-  --navy-deep: #082a66;
+  --navy: #123a5e;
+  --navy-deep: #0a2743;
   --bg: #ffffff;
   --bg-alt: #f7f8fa;
-  --ink: #343a40;
-  --ink-soft: #495057;
-  --ink-muted: #868e96;
-  --line: #dee2e6;
+  --ink: #1f2430;
+  --ink-soft: #4b5563;
+  --ink-muted: #6b7280;
+  --line: #e2e5ea;
   --sidebar-w: 17rem;
 }
 
@@ -27,19 +27,18 @@ body {
 }
 
 h1, h2, h3, h4 {
-  font-family: "Saira Extra Condensed", sans-serif;
+  font-family: "Ubuntu", sans-serif;
   font-weight: 700;
-  text-transform: uppercase;
   color: var(--ink);
-  letter-spacing: .01em;
+  letter-spacing: 0;
   margin: 0 0 .3em;
 }
 
-h1 { font-size: 4.2rem; line-height: 1.02; }
-h1 .accent { color: var(--navy); }
-h2 { font-size: 2.2rem; margin-bottom: 1.6rem; }
-h3 { font-size: 1.3rem; text-transform: none; margin-bottom: .15em; }
-h4 { font-size: 1.05rem; text-transform: none; margin-bottom: .2em; }
+h1 { font-size: 2.9rem; line-height: 1.15; font-weight: 500; }
+h1 .accent { color: var(--navy); font-weight: 700; }
+h2 { font-size: 1.65rem; margin-bottom: 1.6rem; text-transform: uppercase; letter-spacing: .03em; }
+h3 { font-size: 1.25rem; margin-bottom: .15em; }
+h4 { font-size: 1.02rem; text-transform: uppercase; letter-spacing: .03em; margin-bottom: .2em; }
 
 p { margin: 0 0 1em; }
 a { color: var(--navy); text-decoration: none; }
@@ -59,15 +58,15 @@ a:hover { color: var(--navy-deep); text-decoration: underline; }
   border: .4rem solid rgba(255,255,255,.2);
 }
 .sidebar .brand span {
-  font-family: "Saira Extra Condensed", sans-serif;
-  font-weight: 700; text-transform: uppercase; font-size: 1.3rem; color: #fff;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 500; font-size: 1.25rem; color: #fff;
   text-align: center;
 }
 
 nav.side-nav { display: flex; flex-direction: column; width: 100%; padding: 0 0 1rem; }
 nav.side-nav a {
   color: rgba(255,255,255,.8);
-  font-family: "Saira Extra Condensed", sans-serif;
+  font-family: "Ubuntu", sans-serif;
   font-weight: 600; text-transform: uppercase; letter-spacing: .04em;
   font-size: 1rem;
   padding: .55rem 1.5rem;
@@ -100,7 +99,7 @@ section.resume-section:last-of-type { border-bottom: none; }
 
 .subheading {
   text-transform: uppercase; font-weight: 600; letter-spacing: .02em;
-  font-family: "Saira Extra Condensed", sans-serif;
+  font-family: "Ubuntu", sans-serif;
   font-size: 1.15rem; color: var(--navy); margin-bottom: .6rem;
 }
 
@@ -109,7 +108,7 @@ section.resume-section:last-of-type { border-bottom: none; }
 .actions { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.6rem 0 2rem; }
 .btn {
   display: inline-flex; align-items: center; gap: .4em;
-  font-family: "Saira Extra Condensed", sans-serif;
+  font-family: "Ubuntu", sans-serif;
   font-weight: 700; text-transform: uppercase; letter-spacing: .03em;
   font-size: .98rem;
   padding: .65em 1.3em; border-radius: 3px;
@@ -131,7 +130,7 @@ section.resume-section:last-of-type { border-bottom: none; }
 .icon-row svg { width: 15px; height: 15px; }
 
 .figures { display: flex; flex-wrap: wrap; gap: 2.2rem; margin: 1.8rem 0 0; }
-.figures .f-v { font-family: "Saira Extra Condensed", sans-serif; font-weight: 700; font-size: 2.1rem; color: var(--navy); line-height: 1; }
+.figures .f-v { font-family: "Ubuntu", sans-serif; font-weight: 700; font-size: 2.1rem; color: var(--navy); line-height: 1; }
 .figures .f-k { font-size: .85rem; color: var(--ink-muted); margin-top: .3em; }
 
 /* ---- resume items ---- */
@@ -143,7 +142,7 @@ section.resume-section:last-of-type { border-bottom: none; }
 .resume-content { flex: 1 1 26rem; min-width: 0; }
 .resume-date {
   flex: 0 0 auto; color: var(--navy);
-  font-family: "Saira Extra Condensed", sans-serif; font-weight: 600;
+  font-family: "Ubuntu", sans-serif; font-weight: 600;
   font-size: 1.05rem; white-space: nowrap;
 }
 .resume-content ul { margin: .6em 0 0; padding-left: 1.2em; color: var(--ink-soft); }
@@ -153,7 +152,7 @@ section.resume-section:last-of-type { border-bottom: none; }
 .meta-row { display: flex; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 1.6rem; }
 .meta-row:last-child { margin-bottom: 0; }
 .meta-row .m-title { font-weight: 600; color: var(--ink); }
-.meta-row .m-date { color: var(--navy); font-family: "Saira Extra Condensed", sans-serif; font-weight: 600; white-space: nowrap; }
+.meta-row .m-date { color: var(--navy); font-family: "Ubuntu", sans-serif; font-weight: 600; white-space: nowrap; }
 
 /* ---- skills ---- */
 .skill-group { margin-bottom: 1.6rem; }
