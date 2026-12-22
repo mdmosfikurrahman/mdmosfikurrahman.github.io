@@ -115,6 +115,7 @@ section.resume-section:last-of-type { border-bottom: none; }
   padding: .65em 1.3em; border-radius: 3px;
   text-decoration: none; border: 2px solid var(--navy);
 }
+.btn svg { width: 16px; height: 16px; flex-shrink: 0; }
 .btn-primary { background: var(--navy); color: #fff; }
 .btn-primary:hover { background: var(--navy-deep); border-color: var(--navy-deep); color: #fff; text-decoration: none; }
 .btn-outline { background: transparent; color: var(--navy); }
